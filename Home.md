@@ -48,3 +48,5 @@ Con el asiento incluido: 190 cm de largo
   * FSCOM  Aplicación para leer y escribir  variables usando FSUIPC, y comunicarlas mediante USB con la placa BusCard.
   * BusCard  Placa electrónica cuya funcionalidad es la comunicar la cabina casera con el PC y controlar el panel de instrumentos usando la ioCard Master y un bus RS485 para instrumentos inteligentes como el COMM.
 
+Foto:
+https://lh6.googleusercontent.com/-1WPPOavGaf8/T01sy5hJY0I/AAAAAAAAAhA/S1IbSbTpfAA/s800/DSC00225.JPG

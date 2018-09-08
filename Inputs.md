@@ -8,6 +8,7 @@ Se describen la conexiones del conector de entradas digitales () con los element
 
 El cable cinta de este conector esta etiquetado como INPUT 1.
 En la tabla siguiente se muestran las conexiones de este conector con los elementos del panel.
+
 | **Pin** | **Entrada** | **Elemento Panel** |
 |:--------|:------------|:-------------------|
 |1 |001|Fuel Pump Sw|
@@ -58,6 +59,7 @@ Nota: Los pines cuyo elemento esta marcado --- no pueden ser usados, debido al c
 
 
 En la tabla siguiente se muestran las conexiones de este conector con los elementos del panel.
+
 | **Pin** | **Entrada** | **Elemento Panel** |
 |:--------|:------------|:-------------------|
 |1 |037|S/C transponder Push Button|

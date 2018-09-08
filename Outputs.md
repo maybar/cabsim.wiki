@@ -8,6 +8,7 @@ Este página muestra las conexiones de las salidas digitales de la Master Card c
 
 El cable cinta de este conector esta etiquetado como OUTPUT.
 En la tabla siguiente se muestran las conexiones de este conector con los elementos del panel.
+
 | **Pin** | **Entrada** | **Elemento Panel** |
 |:--------|:------------|:-------------------|
 |1 |5V|  |

@@ -9,7 +9,7 @@ El diseño también está orientado para el uso en aviación virtual, por lo que
 
 
 ## Características ##
-  * Simulación del Cessna 182S. Nota: Otros aviones pueden ser soportados.
+  * Simulación del Cessna 182S. Nota: Otros aviones pueden ser soportados(Cessna 172, Beechcraft B58, Piper Archer, etc).
   * Multi-monitor.
   * Uso de tarjeta ioCard Master para controlar los interruptores y luces del panel de intrumentos.
   * Mueble de madera para el panel .
